@@ -10,5 +10,14 @@ public class Main {
 
         System.out.println("\n=== Turkish set ===");
         service.serveSet(turkish);
+
+        System.out.println("\n=== Factory Method demo ===");
+        DrinkFactory espressoFactory = new EspressoFactory();
+        Drink espresso = espressoFactory.create();
+        espresso.serve();
+
+        DrinkFactory turkishCoffeeFactory = new TurkishCoffeeFactoryFM();
+        Drink turkishCoffee = turkishCoffeeFactory.create();
+        turkishCoffee.serve();
     }
 }
